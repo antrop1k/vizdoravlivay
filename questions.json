@@ -1,0 +1,202 @@
+[
+    {
+        "image": "assets/question1.png",
+        "answers": [{"right": true, "text": "нельзя"}, {"right": false, "text": "Можно"}, {"right": false, "text": "можно иногда"}],
+        "correctAnswer": 1
+    },
+    {
+        "image": "assets/question2.png",
+        "answers": [{"right": false, "text": "Можно есть химию когда болеешь"}, {"right": false, "text": "Ты мне ничего не запретишь"}, {"right": true, "text": "Нужно потерпеть на горячем чае и апельсинах"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question3.png",
+        "answers": [{"right": true, "text": "Нужно"}, {"right": false, "text": "нахуй надо"}, {"right": false, "text": "бог поможет"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question4.png",
+        "answers": [{"right": true, "text": "нельзя никого заражать"}, {"right": false, "text": "собаке ничего не будет"}, {"right": false, "text": "если не собака, то можно"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question5.png",
+        "answers": [{"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "если не задохнусь, то все ОК"}, {"right": true, "text": "Нужно проветривать комнату"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question6.png",
+        "answers": [{"right": false, "text": "Нажрусь как свинья"}, {"right": false, "text": "напьюсь тебе на зло"}, {"right": true, "text": "я не пью и не буду"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question7.png",
+        "answers": [{"right": true, "text": "не буду гулять больной"}, {"right": false, "text": "Пару раз ничего не будет"}, {"right": false, "text": "выйду на 5мин сломать снеговик мелкого"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question8.png",
+        "answers": [{"right": false, "text": "буду провоцировать кота взглядом"}, {"right": true, "text": "Буду смотреть добрые дорамы и поднимать настроение"}, {"right": false, "text": "буду токсичить и тебя игнорить"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question9.png",
+        "answers": [{"right": true, "text": "Буду лечиться как скажет врач"}, {"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "САМААААА РЕШУУУУ"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question10.png",
+        "answers": [{"right": false, "text": "сама вылечусь"}, {"right": false, "text": "буду работать больной"}, {"right": true, "text": "Сначала надо полностью вылечиться"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question1.png",
+        "answers": [{"right": true, "text": "нельзя"}, {"right": false, "text": "Можно"}, {"right": false, "text": "можно иногда"}],
+        "correctAnswer": 1
+    },
+    {
+        "image": "assets/question2.png",
+        "answers": [{"right": false, "text": "Можно есть химию когда болеешь"}, {"right": false, "text": "Ты мне ничего не запретишь"}, {"right": true, "text": "Нужно потерпеть на горячем чае и апельсинах"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question3.png",
+        "answers": [{"right": true, "text": "Нужно"}, {"right": false, "text": "нахуй надо"}, {"right": false, "text": "бог поможет"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question4.png",
+        "answers": [{"right": true, "text": "нельзя никого заражать"}, {"right": false, "text": "собаке ничего не будет"}, {"right": false, "text": "если не собака, то можно"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question5.png",
+        "answers": [{"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "если не задохнусь, то все ОК"}, {"right": true, "text": "Нужно проветривать комнату"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question6.png",
+        "answers": [{"right": false, "text": "Нажрусь как свинья"}, {"right": false, "text": "напьюсь тебе на зло"}, {"right": true, "text": "я не пью и не буду"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question7.png",
+        "answers": [{"right": true, "text": "не буду гулять больной"}, {"right": false, "text": "Пару раз ничего не будет"}, {"right": false, "text": "выйду на 5мин сломать снеговик мелкого"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question8.png",
+        "answers": [{"right": false, "text": "буду провоцировать кота взглядом"}, {"right": true, "text": "Буду смотреть добрые дорамы и поднимать настроение"}, {"right": false, "text": "буду токсичить и тебя игнорить"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question9.png",
+        "answers": [{"right": true, "text": "Буду лечиться как скажет врач"}, {"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "САМААААА РЕШУУУУ"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question10.png",
+        "answers": [{"right": false, "text": "сама вылечусь"}, {"right": false, "text": "буду работать больной"}, {"right": true, "text": "Сначала надо полностью вылечиться"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question1.png",
+        "answers": [{"right": true, "text": "нельзя"}, {"right": false, "text": "Можно"}, {"right": false, "text": "можно иногда"}],
+        "correctAnswer": 1
+    },
+    {
+        "image": "assets/question2.png",
+        "answers": [{"right": false, "text": "Можно есть химию когда болеешь"}, {"right": false, "text": "Ты мне ничего не запретишь"}, {"right": true, "text": "Нужно потерпеть на горячем чае и апельсинах"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question3.png",
+        "answers": [{"right": true, "text": "Нужно"}, {"right": false, "text": "нахуй надо"}, {"right": false, "text": "бог поможет"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question4.png",
+        "answers": [{"right": true, "text": "нельзя никого заражать"}, {"right": false, "text": "собаке ничего не будет"}, {"right": false, "text": "если не собака, то можно"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question5.png",
+        "answers": [{"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "если не задохнусь, то все ОК"}, {"right": true, "text": "Нужно проветривать комнату"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question6.png",
+        "answers": [{"right": false, "text": "Нажрусь как свинья"}, {"right": false, "text": "напьюсь тебе на зло"}, {"right": true, "text": "я не пью и не буду"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question7.png",
+        "answers": [{"right": true, "text": "не буду гулять больной"}, {"right": false, "text": "Пару раз ничего не будет"}, {"right": false, "text": "выйду на 5мин сломать снеговик мелкого"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question8.png",
+        "answers": [{"right": false, "text": "буду провоцировать кота взглядом"}, {"right": true, "text": "Буду смотреть добрые дорамы и поднимать настроение"}, {"right": false, "text": "буду токсичить и тебя игнорить"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question9.png",
+        "answers": [{"right": true, "text": "Буду лечиться как скажет врач"}, {"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "САМААААА РЕШУУУУ"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question10.png",
+        "answers": [{"right": false, "text": "сама вылечусь"}, {"right": false, "text": "буду работать больной"}, {"right": true, "text": "Сначала надо полностью вылечиться"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question1.png",
+        "answers": [{"right": true, "text": "нельзя"}, {"right": false, "text": "Можно"}, {"right": false, "text": "можно иногда"}],
+        "correctAnswer": 1
+    },
+    {
+        "image": "assets/question2.png",
+        "answers": [{"right": false, "text": "Можно есть химию когда болеешь"}, {"right": false, "text": "Ты мне ничего не запретишь"}, {"right": true, "text": "Нужно потерпеть на горячем чае и апельсинах"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question3.png",
+        "answers": [{"right": true, "text": "Нужно"}, {"right": false, "text": "нахуй надо"}, {"right": false, "text": "бог поможет"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question4.png",
+        "answers": [{"right": true, "text": "нельзя никого заражать"}, {"right": false, "text": "собаке ничего не будет"}, {"right": false, "text": "если не собака, то можно"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question5.png",
+        "answers": [{"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "если не задохнусь, то все ОК"}, {"right": true, "text": "Нужно проветривать комнату"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question6.png",
+        "answers": [{"right": false, "text": "Нажрусь как свинья"}, {"right": false, "text": "напьюсь тебе на зло"}, {"right": true, "text": "я не пью и не буду"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question7.png",
+        "answers": [{"right": true, "text": "не буду гулять больной"}, {"right": false, "text": "Пару раз ничего не будет"}, {"right": false, "text": "выйду на 5мин сломать снеговик мелкого"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question8.png",
+        "answers": [{"right": false, "text": "буду провоцировать кота взглядом"}, {"right": true, "text": "Буду смотреть добрые дорамы и поднимать настроение"}, {"right": false, "text": "буду токсичить и тебя игнорить"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question9.png",
+        "answers": [{"right": true, "text": "Буду лечиться как скажет врач"}, {"right": false, "text": "ПОХУЙ"}, {"right": false, "text": "САМААААА РЕШУУУУ"}],
+        "correctAnswer": 0
+    },
+    {
+        "image": "assets/question10.png",
+        "answers": [{"right": false, "text": "сама вылечусь"}, {"right": false, "text": "буду работать больной"}, {"right": true, "text": "Сначала надо полностью вылечиться"}],
+        "correctAnswer": 0
+    }
+]
