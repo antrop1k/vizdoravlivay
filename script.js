@@ -92,8 +92,16 @@ class playGame extends Phaser.Scene {
 }
 
 function createAnswerButton(scene, x, y, text, answerIndex) {
-    const button = scene.add.image(x, y, 'button').setInteractive().setScale(0.4);
-    const buttonText = scene.add.text(x, y, text, { font: '16px Arial', fill: '#000' }).setOrigin(0.5);
+    const button = scene.add.image(x, y, 'button').setInteractive().setScale(0.8);
+
+    //  Задаем смещение для текста
+    const textOffsetX = 0; // Смещение по горизонтали (вправо)
+    const textOffsetY = 25; // Смещение по вертикали (вверх)
+
+    const buttonText = scene.add.text(x + textOffsetX, y + textOffsetY, text, {
+        font: '16px Arial',
+        fill: '#ffffffff'
+    }).setOrigin(0.5); // Центрируем текст относительно его позиции
 
     button.on('pointerdown', function() {
         checkAnswer(scene, answerIndex);
@@ -105,6 +113,7 @@ function createAnswerButton(scene, x, y, text, answerIndex) {
         index: answerIndex
     };
 }
+
 
 function loadQuestion(scene) {
     if (currentQuestionIndex >= questionData.length) {
